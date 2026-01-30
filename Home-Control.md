@@ -1,7 +1,0 @@
-# Hardware Documentation
-
-
-# Link collections
-## Infos
-## Items
-[Optokoppler bei Pollin](https://www.pollin.de/p/sharp-optokoppler-pc123-10-stueck-121101)
