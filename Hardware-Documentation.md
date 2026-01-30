@@ -3,18 +3,15 @@
 [Maximal current per Pin](https://www.scribd.com/doc/101830961/GPIO-Pads-Control2)
 ## Esp 32
 # Software
+## [Github Markup](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
 ## Docker
 ## Modbus
 ## MQTT
 ## MariaDB
 # EVSE
 ## Normen
-[IEC 62196-2 Type 2](https://en.wikipedia.org/wiki/Type_2_connector)
-
-[Communication Protocoll SAE J1772](https://en.wikipedia.org/wiki/SAE_J1772)
-
-[Cable connection](https://lh3.googleusercontent.com/pw/ACtC-3fDDlEbWtffE49DN4c5PgPHrj76Ar1jqy-HQKVP8kJDt4wJv1ATemwH-fjDGTRW4VmnzERbSvuW_Nkj6JSEGN59IHGyxlpwRZLysZEtgAv-GGXucPv2b8ro8c8ew7_lQIvafx0oxPcAcOr4DKNKpTJKaA=w978-h486-no?authuser=0)
-
-ABB Terra
-
+[IEC 62196-2 Type 2](https://en.wikipedia.org/wiki/Type_2_connector)<br/>
+[Communication Protocoll SAE J1772](https://en.wikipedia.org/wiki/SAE_J1772)<br/>
+[Cable connection](https://lh3.googleusercontent.com/pw/ACtC-3fDDlEbWtffE49DN4c5PgPHrj76Ar1jqy-HQKVP8kJDt4wJv1ATemwH-fjDGTRW4VmnzERbSvuW_Nkj6JSEGN59IHGyxlpwRZLysZEtgAv-GGXucPv2b8ro8c8ew7_lQIvafx0oxPcAcOr4DKNKpTJKaA=w978-h486-no?authuser=0)<br/>
+## ABB Terra
 [Modbus dokumentation ABB Terra Wallbox](https://library.e.abb.com/public/4124e0d39f614ba7b0a7a6f7a2ce1f99/ABB_Terra_AC_Charger_ModbusCommunication_v1.7.pdf)
