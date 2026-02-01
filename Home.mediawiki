@@ -1,0 +1,6 @@
+Welcome to the homeControl wiki!
+=[[Hardware-Documentation|Documentation]] of Hard- and Software used=
+=Link collections=
+==Infos==
+==Items==
+[https://www.pollin.de/p/sharp-optokoppler-pc123-10-stueck-121101 Optokoppler] bei Pollin
