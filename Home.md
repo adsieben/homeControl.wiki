@@ -1,5 +1,5 @@
 Welcome to the homeControl wiki!
-# [Dokumentation](https://github.com/adsieben/homeControl/wiki/Hardware-Documentation)
+# [Dokumentation](https://github.com/adsieben/homeControl/wiki/Hardware-Documentation) of Hard- and Software used 
 
 # Link collections
 ## Infos
