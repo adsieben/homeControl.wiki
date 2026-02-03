@@ -1,7 +1,38 @@
 # Installation
-Create a working directory with
-`/mosquitto/config
-/mosquitto/data
-/mosquitto/log
-`
-Fetch and run the [Dockerimage](https://hub.docker.com/_/eclipse-mosquitto)
+Create a working directory with subfolders
+
+```
+./mosquitto/config 
+./mosquitto/data
+./mosquitto/log
+```
+`$ mkdir -p ./mosquitto/{config,data,log}`
+
+Create the config file:
+```
+cat <<EOF > ./mosquitto/config/mosquitto.conf
+persistence true
+persistence_location /mosquitto/data/
+log_dest file /mosquitto/log/mosquitto.log
+EOF
+```
+
+Don't change to the mosquitto working directory
+```
+cd mosquitto
+cd ..
+```
+
+Fetch and run the [Dockerimage](https://hub.docker.com/_/eclipse-mosquitto) 
+```
+$ docker run -it -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$PWD/mosquitto/data:/mosquitto/data" -v "$PWD/mosquitto/log:/mosquitto/log" eclipse-mosquitto
+
+```
+of using alpine linux as base (small: 5MB)
+```
+$ docker run -it -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$PWD/mosquitto/data:/mosquitto/data" -v "$PWD/mosquitto/log:/mosquitto/log" eclipse-mosquitto:alpine
+```
+
+or use Docker [volumes](https://docs.docker.com/engine/storage/volumes/).
+
+
