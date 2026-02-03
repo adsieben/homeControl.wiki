@@ -8,6 +8,7 @@
 ## Docker
 ## Modbus
 ## [[MQTT]]
+## [[SmartMeter]] CHNT DTSU666
 ## MariaDB
 # Hardware, Items
 ## EVSE
