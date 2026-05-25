@@ -1,5 +1,6 @@
 # Mikro PC / Controller
 ## Rasperry Pi
+[Setup](./Hardware-Documentation.rpi.setup) for minimal resources with running linux system
 [Maximal current per Pin](https://www.scribd.com/doc/101830961/GPIO-Pads-Control2)
 ## Esp 32
 ## [OS administration and tools](OS-Administration-and-Tools)
