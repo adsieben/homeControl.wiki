@@ -19,10 +19,15 @@
 * after verifying system release is at least trixie or newer install rpi-usb-gadget `apt install rpi-usb-gadget` 
   and turn it on ``rpi-usb-gadget on`` and reboot the system ``systemctl poweroff``
 To get it working is a little bit playing around.<br/>
-One way is to set the connection to "shard to other computers" in Networkmanager on the host computer. 
-After restarting the Networkmanager.service `systemctl restart Networkmanager`, Rasperry pi
-should assign an address ending with a 1 (e. g. 10.12.194.1/28). The host computer gets an address 
-like 10.12.194.10/28, and can now connect to rasperry pi.
+The Rasperry Pi sets up two connection with Networkmanager. One as "shared", that provides a dhcp client. So
+setting a connection to "Automatic (DHCP)" to the new adapter called something like "en....." in Networkmanager 
+on the host computer enables a direct communication from host to rasperry pi. The ip-address of the rasperry pi 
+in this case ends with "xxx.yyy.zzz.1" where "xxx.yyy.zzz" is the network part of the assigned ip-address on 
+the newly found ethernet device "en....".<br/>
+An other option is the use of the "client" connection, that has been established on rasperry pi, where the 
+host computer must provide a dhcp service and assigns the ip address to the rasperry pi.<br/>
+In both case the host computer must act as a router, where the "en..." device is masquerated
+to enable internet on rasperry pi.  
 
 
 
