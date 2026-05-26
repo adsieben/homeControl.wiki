@@ -4,13 +4,6 @@
 [Maximal current per Pin](https://www.scribd.com/doc/101830961/GPIO-Pads-Control2)
 ## Esp 32
 ## [OS administration and tools](OS-Administration-and-Tools)
-# Software
-## [Github Markup](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
-## Docker
-## Modbus
-## [[MQTT]]
-## [Smartmeter](./Hardware-Documentation.SmartMeter-CHNT-DTSU-666) CHNT DTSU666
-## MariaDB
 # Hardware, Items
 ## EVSE
 ### Normen
