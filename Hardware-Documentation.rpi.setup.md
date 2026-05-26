@@ -2,7 +2,7 @@
 * Running linux system with SD-Card port
 * SD-Card, min 16GB
 * Internet Connection
-* Rasperry Pi 4 or 5
+* Raspberry Pi 4 or 5
 ## Getting image
 * [Download](https://www.raspberrypi.com/software/operating-systems/) to `.../Download/Dir`
 * decompress with `unxz .../Download/Dir/2026..raspio...xz`
@@ -21,18 +21,19 @@
   and turn it on ``rpi-usb-gadget on`` and reboot the system ``systemctl poweroff``
 * enable ssh `systemctl enable sshd`
 * don't forget to add an user
+
 To get it working is a little bit playing around.<br/>
-The Rasperry Pi sets up two connection with Networkmanager. One as "shared", that provides a dhcp client. So
+The Raspberry Pi sets up two connection with Networkmanager. One as "shared", that provides a dhcp client. So
 setting a connection to "Automatic (DHCP)" to the new adapter called something like "en....." in Networkmanager 
-on the host computer enables a direct communication from host to rasperry pi. The ip-address of the rasperry pi 
+on the host computer enables a direct communication from host to raspberry pi. The ip-address of the raspberry pi 
 in this case ends with "xxx.yyy.zzz.1" where "xxx.yyy.zzz" is the network part of the assigned ip-address on 
 the newly found ethernet device "en....".<br/>
-An other option is the use of the "client" connection, that has been established on rasperry pi, where the 
-host computer must provide a dhcp service and assigns the ip address to the rasperry pi.<br/>
+An other option is the use of the "client" connection, that has been established on raspberry pi, where the 
+host computer must provide a dhcp service and assigns the ip address to the raspberry pi.<br/>
 In both case the host computer must act as a router, where the "en..." device is masquerated
-to enable internet on rasperry pi.  
-### [Rasperry Pi Connect](https://www.raspberrypi.com/documentation/services/connect.html)
-is also a possibility to connect to rasperry pi, when it has been successfully configurated 
-tp reach the internet.
+to enable internet on raspberry pi.  
+### [Raspberry Pi Connect](https://www.raspberrypi.com/documentation/services/connect.html)
+is also a possibility to connect to raspberry pi, when it has been successfully configurated 
+to reach the internet.
 
 
