@@ -9,7 +9,7 @@
 ## Docker
 ## Modbus
 ## [[MQTT]]
-## [Smartmeter](./SmartMeter-CHNT-DTSU-666) CHNT DTSU666
+## [Smartmeter](./Hardware-Documentation.SmartMeter-CHNT-DTSU-666) CHNT DTSU666
 ## MariaDB
 # Hardware, Items
 ## EVSE
