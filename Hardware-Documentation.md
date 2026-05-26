@@ -21,3 +21,6 @@
 [Modbus dokumentation ABB Terra Wallbox](https://library.e.abb.com/public/4124e0d39f614ba7b0a7a6f7a2ce1f99/ABB_Terra_AC_Charger_ModbusCommunication_v1.7.pdf)
 ## Smartmeter Chint
 [Manual](https://chint.it/wp-content/uploads/product-docs/DTSU666/Istruzioni/Istruzioni%20DTSU666%20.pdf)
+## Items
+### Electronic staff
+[Optokoppler](https://www.pollin.de/p/sharp-optokoppler-pc123-10-stueck-121101) bei Pollin
