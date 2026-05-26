@@ -28,6 +28,8 @@ An other option is the use of the "client" connection, that has been established
 host computer must provide a dhcp service and assigns the ip address to the rasperry pi.<br/>
 In both case the host computer must act as a router, where the "en..." device is masquerated
 to enable internet on rasperry pi.  
-
+### [Rasperry Pi Connect](https://www.raspberrypi.com/documentation/services/connect.html)
+is also a possibility to connect to rasperry pi, when it has been successfully configurated 
+tp reach the internet.
 
 
