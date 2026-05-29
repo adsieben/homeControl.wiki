@@ -23,7 +23,7 @@ EOF
 sudo apt update
 ```
 
-### Install the Docker packages
+## Install the Docker packages
 ```
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
@@ -34,4 +34,19 @@ sudo systemctl start docker
 sudo systemctl enable docker
 ```
 
+## Post Install Routines
+### [Running docker images as non root](https://docs.docker.com/engine/install/linux-postinstall/)
+
+To create the docker group and add your user:
+
+Create the docker group.
+```
+sudo groupadd docker
+```
+
+Add your user to the docker group.
+```
+sudo usermod -aG docker $USER
+```
+Log out and log back in so that your group membership is re-evaluated.
 
