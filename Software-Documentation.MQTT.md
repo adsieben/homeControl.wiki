@@ -28,7 +28,7 @@ Fetch and run the [Dockerimage](https://hub.docker.com/_/eclipse-mosquitto)
 $ docker run -it -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$PWD/mosquitto/data:/mosquitto/data" -v "$PWD/mosquitto/log:/mosquitto/log" eclipse-mosquitto
 
 ```
-of using alpine linux as base (small: 5MB)
+or using alpine linux as base (small: 5MB)
 ```
 $ docker run -it -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$PWD/mosquitto/data:/mosquitto/data" -v "$PWD/mosquitto/log:/mosquitto/log" eclipse-mosquitto:alpine
 ```
