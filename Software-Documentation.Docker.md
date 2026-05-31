@@ -77,8 +77,16 @@ docker run --rm -it ubuntu bash
 "t" allocate a tty, "i" connects to it, "rm" deletes the container after ending.
 The container stops when the program exits. To start a container, that keeps alive:
 ```
-docker run --rm -d ubuntu tail -f /etc/hostname
-docker run --rm -d ubuntu sleep inf
+docker run --rm -d _my.container_ tail -f /etc/hostname
+docker run --rm -d _my.container_ sleep inf
+```
+To start an image automatically when docker starts use the 
+[restart policy](https://docs.docker.com/engine/containers/start-containers-automatically/) 
+```
+docker run --restart always -d _my.container_ tail -f /etc/hostname
+```
+```
+docker update --restart always _my.container_
 ```
 
 
