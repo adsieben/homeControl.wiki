@@ -45,4 +45,12 @@ The [restart policy](https://docs.docker.com/engine/containers/start-containers-
 $ docker run --restart always -d -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$PWD/mosquitto/data:/mosquitto/data" -v "$PWD/mosquitto/log:/mosquitto/log" eclipse-mosquitto:alpine
 ```
 
-
+# Usage
+On a terminal a subscriber can be started
+```
+mosquitto_sub -h host -t "topic/CaseSensitive"
+```
+On an other a publisher can be started
+```
+mosquitto_pub -h host -t "topic/CaseSensitive" -m "Message"
+```
