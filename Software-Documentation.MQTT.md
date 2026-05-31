@@ -54,3 +54,6 @@ On an other a publisher can be started
 ```
 mosquitto_pub -h host -t "topic/CaseSensitive" -m "Message"
 ```
+
+# Sources
+* https://www.emqx.com/en/blog/mosquitto-mqtt-broker-pros-cons-tutorial-and-modern-alternatives
