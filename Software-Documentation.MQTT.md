@@ -1,4 +1,6 @@
 # Installation
+[Long instruction](https://github.com/sukesh-ak/setup-mosquitto-with-docker?tab=readme-ov-file)
+
 Create a working directory with subfolders
 
 ```
