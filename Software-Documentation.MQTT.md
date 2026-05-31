@@ -35,4 +35,9 @@ $ docker run -it -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$
 
 or use Docker [volumes](https://docs.docker.com/engine/storage/volumes/).
 
+The [restart policy](https://docs.docker.com/engine/containers/start-containers-automatically/) can be used to start the container when docker starts:
+```
+$ docker run --restart always -d -p 1883:1883 -v "$PWD/mosquitto/config:/mosquitto/config" -v "$PWD/mosquitto/data:/mosquitto/data" -v "$PWD/mosquitto/log:/mosquitto/log" eclipse-mosquitto:alpine
+```
+
 
