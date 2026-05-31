@@ -1,5 +1,6 @@
 # Install docker on raspberry pi
 Follow these [instructions](https://docs.docker.com/engine/install/debian/)
+
 ## Summary of official doku:
 ### Activate docker repository
 ```
@@ -51,6 +52,22 @@ sudo usermod -aG docker $USER
 Log out and log back in so that your group membership is re-evaluated.
 
 # Working with Docker
+
+## Network issues
+There are many issues reported, when the computer acts as a router for (e. g. https://forums.docker.com/t/docker-stops-internet-on-local-machine/141536)
+* virtual machines
+* docker instances
+* hardware connected clients, that need access to internet
+
+There is no simple solutions that solves all setups. In that cases an advanced knowledge about
+* Network management (NetworkManager)
+* iptables
+* nftables
+
+does not harm. Do not get frustrated even when some tools switch from one network tool to another 
+and your solution gets worthless. We work on a system that gets forward and it is developing all
+the time.
+
 ## [Run](https://docs.docker.com/reference/cli/docker/container/run/) an image
 The instance needs an image, that can be [build](https://docs.docker.com/reference/cli/docker/buildx/build/)
 or taken from somewhere. To **run** a **new** container and attach to a bash:
