@@ -3,6 +3,7 @@
 ## [Docker](./Software-Documentation.Docker)
 ## Modbus
 # Software
+## [Grafana](./Software-Documentation.Grafana)
 ## [MariaDB](./Software-Documentation.MariaDB)
 ## [MQTT](./Software-Documentation.MQTT)
   
