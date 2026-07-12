@@ -1,5 +1,5 @@
 # Administration
-## [Rename USB-tty](./OS-Administration-and-Tools/Rename-USB-tty)
+## [Rename USB-tty](./OS-Administration-and-Tools.Rename-USB-tty)
 # Tools
 ## apt
 <code>apt</code> is used to install software and update the system. Before installing new software and updating the system the software list has to be updated with <code>apt update</code>.
