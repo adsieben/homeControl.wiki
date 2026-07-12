@@ -1,3 +1,5 @@
+# Administration
+## [Rename USB-tty](./OS-Administration-and-Tools/Rename-USB-tty/new)
 # Tools
 ## apt
 <code>apt</code> is used to install software and update the system. Before installing new software and updating the system the software list has to be updated with <code>apt update</code>.
@@ -16,7 +18,6 @@ Multiple terminals in one
 <kbd>Ctrl</kbd> + <kbd>a</kbd>, <kbd>d</kbd> deattaches from screen
 
 <kbd>Ctrl</kbd> + <kbd>d</kbd> terminates the actual terminal
-
 
 
 <code>function</code>
