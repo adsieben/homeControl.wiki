@@ -17,3 +17,7 @@
 ## Items
 ### Electronic staff
 [Optokoppler](https://www.pollin.de/p/sharp-optokoppler-pc123-10-stueck-121101) bei Pollin
+
+<!--
+#REDIRECT [[https://github.com/adsieben/homeControl/wiki]]
+--> 
